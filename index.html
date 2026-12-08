@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سالم كوير | Salem Kwair</title>
+<title>About Salem</title>
 <meta name="description" content="السيرة الذاتية التفاعلية لسالم محمد كوير - مطور ويب ومتخصص تقنية معلومات | Interactive CV of Salem Mohammed Kwair - Web Developer & IT Specialist">
 <meta name="theme-color" content="#f5f7fc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -301,15 +301,13 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
 </section>
 </main>
 
-<footer><div class="container">© <span id="year"></span> <span data-i18n="name"></span> — <span data-i18n="footer"></span></div></footer>
-
 <script>
 const I18N = {
 ar:{
- brand:"سالم كوير", nav_about:"نبذة", nav_skills:"المهارات", nav_exp:"الخبرات", nav_edu:"التعليم والإنجازات", nav_contact:"تواصل",
- badge:"متاح لفرص العمل والمشاريع", hi:"مرحباً، أنا", name:"سالم محمد كوير",
+ brand:"About Me", nav_about:"نبذة", nav_skills:"المهارات", nav_exp:"الخبرات", nav_edu:"التعليم والإنجازات", nav_contact:"تواصل",
+ badge:"متاح لفرص العمل والمشاريع", hi:"مرحباً، أنا", name:"سالم",
  hero_lead:"متخصص تقنية معلومات ومطوّر ويب في الرياض. أحوّل متطلبات العملاء إلى حلول رقمية عملية: صفحات هبوط، أنظمة تسجيل، ولوحات إدارة.",
- cta_pdf:"تحميل السيرة (PDF)",
+ cta_pdf:"تحميل ال CV",
  roles:["مطوّر ويب","متخصص تقنية معلومات","مطوّر واجهات مستخدم","مهتم بالذكاء الاصطناعي"],
  about_p1:"مهتم بتقنية المعلومات وتطوير البرمجيات، ولدي خبرة عملية في تنفيذ المشاريع التقنية وتطوير صفحات الويب والأنظمة الإلكترونية، والعمل مع العملاء وتحويل متطلباتهم إلى حلول رقمية.",
  about_p2:"أمتلك معرفة بـ HTML وCSS وJavaScript وPHP وSQL، إلى جانب اهتمام بتطبيقات الذكاء الاصطناعي والرؤية الحاسوبية. أطمح إلى تطوير مهاراتي والمساهمة في تنفيذ المشاريع التقنية وتحقيق أهداف المنشأة.",
@@ -340,10 +338,10 @@ ar:{
  footer:"جميع الحقوق محفوظة"
 },
 en:{
- brand:"Salem Kwair", nav_about:"About", nav_skills:"Skills", nav_exp:"Experience", nav_edu:"Education & Achievements", nav_contact:"Contact",
- badge:"Open to work & projects", hi:"Hi, I'm", name:"Salem Mohammed Kwair",
+ brand:"About Me", nav_about:"About", nav_skills:"Skills", nav_exp:"Experience", nav_edu:"Education & Achievements", nav_contact:"Contact",
+ badge:"Open to work & projects", hi:"Hi, I'm", name:"Salem",
  hero_lead:"IT specialist and web developer based in Riyadh. I turn client requirements into practical digital solutions: landing pages, registration systems, and admin dashboards.",
- cta_pdf:"Download CV (PDF)",
+ cta_pdf:"Download CV",
  roles:["Web Developer","IT Specialist","UI Developer","AI Enthusiast"],
  about_p1:"I'm passionate about information technology and software development, with hands-on experience delivering technical projects, building web pages and electronic systems, and turning client requirements into digital solutions.",
  about_p2:"I work with HTML, CSS, JavaScript, PHP and SQL, and I'm interested in AI and computer vision applications. I aim to keep growing my skills and contribute to technical projects that help organizations reach their goals.",
@@ -411,7 +409,6 @@ $('#menuBtn').onclick = () => $('#nav').classList.toggle('open');
 $$('nav a').forEach(a => a.addEventListener('click', () => $('#nav').classList.remove('open')));
 
 setLang(lang);
-$('#year').textContent = new Date().getFullYear();
 
 // scroll reveal
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
