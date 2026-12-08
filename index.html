@@ -5,22 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>سالم كوير | Salem Kwair</title>
 <meta name="description" content="السيرة الذاتية التفاعلية لسالم محمد كوير - مطور ويب ومتخصص تقنية معلومات | Interactive CV of Salem Mohammed Kwair - Web Developer & IT Specialist">
-<meta name="theme-color" content="#0b0f1a">
+<meta name="theme-color" content="#f5f7fc">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0f1a; --bg2:#111729; --card:#141b2e; --line:#243050;
-  --text:#e8ecf6; --muted:#9aa6c4; --accent:#38bdf8; --accent2:#a78bfa;
-  --grad:linear-gradient(135deg,#38bdf8,#a78bfa);
-  --radius:18px; --shadow:0 10px 40px rgba(0,0,0,.35);
-}
-html[data-theme="light"]{
   --bg:#f5f7fc; --bg2:#eaeffa; --card:#ffffff; --line:#d9e0f0;
-  --text:#121a2e; --muted:#53607f; --accent:#0284c7; --accent2:#7c3aed;
+  --text:#121a2e; --muted:#53607f; --accent:#0284c7;
   --grad:linear-gradient(135deg,#0284c7,#7c3aed);
-  --shadow:0 10px 30px rgba(30,50,100,.12);
+  --radius:18px; --shadow:0 10px 30px rgba(30,50,100,.12);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -51,7 +45,6 @@ html[dir="rtl"]{--end:left}
 header{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
 .logo{font-weight:800;font-size:1.15rem;display:flex;align-items:center;gap:10px}
-.logo b{width:36px;height:36px;border-radius:10px;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:.95rem}
 nav ul{display:flex;gap:4px;list-style:none}
 nav a{padding:8px 12px;border-radius:10px;color:var(--muted);font-size:.92rem;font-weight:500;transition:.2s}
 nav a:hover,nav a.active{color:var(--text);background:var(--bg2)}
@@ -80,8 +73,6 @@ nav a:hover,nav a.active{color:var(--text);background:var(--bg2)}
 .lead{margin:18px 0 28px;color:var(--muted);max-width:56ch}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;cursor:pointer;border:1px solid transparent;font:inherit;font-weight:700;transition:.25s}
-.btn.primary{background:var(--grad);color:#fff;box-shadow:0 8px 24px rgba(56,189,248,.28)}
-.btn.primary:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(56,189,248,.4)}
 .btn.ghost{background:var(--card);border-color:var(--line);color:var(--text)}
 .btn.ghost:hover{border-color:var(--accent);transform:translateY(-2px)}
 .code-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;direction:ltr;font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:.82rem}
@@ -103,10 +94,6 @@ nav a:hover,nav a.active{color:var(--text);background:var(--bg2)}
 .info-list li:last-child{border:0;padding:0}
 .info-list span{color:var(--muted)}
 .info-list b{font-weight:600;text-align:end}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
-.stat{text-align:center;padding:20px 10px}
-.stat strong{display:block;font-size:2rem;font-weight:800}
-.stat span{color:var(--muted);font-size:.9rem}
 @media(max-width:860px){.about-grid{grid-template-columns:1fr}}
 
 /* skills */
@@ -127,20 +114,6 @@ nav a:hover,nav a.active{color:var(--text);background:var(--bg2)}
 .tl-item .meta{color:var(--accent);font-size:.88rem;font-weight:600;margin:2px 0 10px}
 .tl-item ul{padding-inline-start:20px;color:var(--muted)}
 .tl-item li{margin-bottom:4px}
-
-/* projects */
-.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
-.project{display:flex;flex-direction:column;gap:12px;padding:0;overflow:hidden}
-.project .thumb{height:130px;display:grid;place-items:center;font-size:2.6rem;background:var(--grad);position:relative}
-.project .thumb::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.25),transparent 60%)}
-.project .body{padding:4px 24px 24px}
-.project h3{margin-bottom:6px;font-size:1.1rem}
-.project p{font-size:.92rem}
-.project .tags{margin-top:14px}
-.project .tag{font-size:.75rem;padding:3px 10px}
-.project:nth-child(2) .thumb{background:linear-gradient(135deg,#34d399,#38bdf8)}
-.project:nth-child(3) .thumb{background:linear-gradient(135deg,#f472b6,#a78bfa)}
-.project:nth-child(4) .thumb{background:linear-gradient(135deg,#fbbf24,#f472b6)}
 
 /* two-col lists */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -167,16 +140,6 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
 .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
-
-@media print{
-  header,#progress,.cta,.tools,.code-card{display:none!important}
-  body,.card{background:#fff!important;color:#000!important}
-  body::before{display:none}
-  section{padding:24px 0;break-inside:avoid}
-  .reveal{opacity:1!important;transform:none!important}
-  .meter i{width:var(--w)!important}
-  .grad{color:#0284c7!important;-webkit-text-fill-color:#0284c7}
-}
 </style>
 </head>
 <body>
@@ -184,19 +147,17 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
 
 <header>
   <div class="container nav">
-    <a href="#home" class="logo"><b>SK</b><span data-i18n="brand"></span></a>
+    <a href="#home" class="logo"><span data-i18n="brand"></span></a>
     <nav id="nav">
       <ul>
         <li><a href="#about" data-i18n="nav_about"></a></li>
         <li><a href="#skills" data-i18n="nav_skills"></a></li>
         <li><a href="#experience" data-i18n="nav_exp"></a></li>
-        <li><a href="#projects" data-i18n="nav_projects"></a></li>
         <li><a href="#education" data-i18n="nav_edu"></a></li>
         <li><a href="#contact" data-i18n="nav_contact"></a></li>
       </ul>
     </nav>
     <div class="tools">
-      <button class="btn-icon" id="themeBtn" aria-label="Theme">🌙</button>
       <button class="btn-icon" id="langBtn" aria-label="Language">EN</button>
       <button class="btn-icon" id="menuBtn" aria-label="Menu">☰</button>
     </div>
@@ -213,9 +174,7 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
       <div class="role"><span id="typed"></span><span class="cursor"></span></div>
       <p class="lead" data-i18n="hero_lead"></p>
       <div class="cta">
-        <a href="#contact" class="btn primary" data-i18n="cta_contact"></a>
-        <a href="#projects" class="btn ghost" data-i18n="cta_work"></a>
-        <button class="btn ghost" onclick="window.print()" data-i18n="cta_pdf"></button>
+        <a href="cv.pdf" download="cv.pdf" class="btn ghost" data-i18n="cta_pdf"></a>
       </div>
     </div>
     <div class="code-card reveal" aria-hidden="true">
@@ -302,35 +261,6 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
   </div>
 </section>
 
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <h2 class="section-title reveal"><i>🚀</i><span data-i18n="nav_projects"></span></h2>
-    <div class="projects">
-      <article class="card project reveal">
-        <div class="thumb">📄</div>
-        <div class="body"><h3 data-i18n="p1_t"></h3><p data-i18n="p1_d"></p>
-          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div></div>
-      </article>
-      <article class="card project reveal">
-        <div class="thumb">🔐</div>
-        <div class="body"><h3 data-i18n="p2_t"></h3><p data-i18n="p2_d"></p>
-          <div class="tags"><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">JS</span></div></div>
-      </article>
-      <article class="card project reveal">
-        <div class="thumb">📊</div>
-        <div class="body"><h3 data-i18n="p3_t"></h3><p data-i18n="p3_d"></p>
-          <div class="tags"><span class="tag">PHP</span><span class="tag">SQL</span><span class="tag">Dashboard</span></div></div>
-      </article>
-      <article class="card project reveal">
-        <div class="thumb">🛍️</div>
-        <div class="body"><h3 data-i18n="p4_t"></h3><p data-i18n="p4_d"></p>
-          <div class="tags"><span class="tag">Web</span><span class="tag">Analytics</span><span class="tag">UI</span></div></div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- EDUCATION -->
 <section id="education">
   <div class="container">
@@ -351,7 +281,7 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
         </ul>
         <h3 style="margin:28px 0 16px" data-i18n="lang_t"></h3>
         <div class="lang-row"><div><span data-i18n="l_ar"></span><small data-i18n="l_ar_lv"></small></div><div class="meter"><i style="--w:100%"></i></div></div>
-        <div class="lang-row"><div><span data-i18n="l_en"></span><small data-i18n="l_en_lv"></small></div><div class="meter"><i style="--w:75%"></i></div></div>
+        <div class="lang-row"><div><span data-i18n="l_en"></span><small data-i18n="l_en_lv"></small></div><div class="meter"><i style="--w:50%"></i></div></div>
       </div>
     </div>
   </div>
@@ -376,10 +306,10 @@ footer{padding:34px 0;border-top:1px solid var(--line);text-align:center;color:v
 <script>
 const I18N = {
 ar:{
- brand:"سالم كوير", nav_about:"نبذة", nav_skills:"المهارات", nav_exp:"الخبرات", nav_projects:"الأعمال", nav_edu:"التعليم والإنجازات", nav_contact:"تواصل",
+ brand:"سالم كوير", nav_about:"نبذة", nav_skills:"المهارات", nav_exp:"الخبرات", nav_edu:"التعليم والإنجازات", nav_contact:"تواصل",
  badge:"متاح لفرص العمل والمشاريع", hi:"مرحباً، أنا", name:"سالم محمد كوير",
  hero_lead:"متخصص تقنية معلومات ومطوّر ويب في الرياض. أحوّل متطلبات العملاء إلى حلول رقمية عملية: صفحات هبوط، أنظمة تسجيل، ولوحات إدارة.",
- cta_contact:"تواصل معي", cta_work:"شاهد أعمالي", cta_pdf:"حفظ كـ PDF",
+ cta_pdf:"تحميل السيرة (PDF)",
  roles:["مطوّر ويب","متخصص تقنية معلومات","مطوّر واجهات مستخدم","مهتم بالذكاء الاصطناعي"],
  about_p1:"مهتم بتقنية المعلومات وتطوير البرمجيات، ولدي خبرة عملية في تنفيذ المشاريع التقنية وتطوير صفحات الويب والأنظمة الإلكترونية، والعمل مع العملاء وتحويل متطلباتهم إلى حلول رقمية.",
  about_p2:"أمتلك معرفة بـ HTML وCSS وJavaScript وPHP وSQL، إلى جانب اهتمام بتطبيقات الذكاء الاصطناعي والرؤية الحاسوبية. أطمح إلى تطوير مهاراتي والمساهمة في تنفيذ المشاريع التقنية وتحقيق أهداف المنشأة.",
@@ -400,10 +330,6 @@ ar:{
  e2_a:"تطوير حلول ويب للمنشآت.",
  e2_b:"العمل على مشاريع تقنية لعرض المنتجات وجمع اهتمام العملاء وتحليل التفاعل.",
  e2_c:"تصميم واجهات إدارية لإدارة البيانات ومتابعة الطلبات والتقارير.",
- p1_t:"صفحات الهبوط", p1_d:"صفحات هبوط احترافية للمنشآت والخدمات، مصممة لجذب الزوار وتحويلهم إلى عملاء.",
- p2_t:"صفحات تسجيل المستخدمين", p2_d:"نماذج وصفحات تسجيل لجمع بيانات المستخدمين وربطها بقاعدة بيانات.",
- p3_t:"لوحات الإدارة", p3_d:"واجهات إدارية لإدارة البيانات ومتابعة الطلبات وعرض التقارير.",
- p4_t:"عرض المنتجات وتحليل التفاعل", p4_d:"حلول لعرض منتجات المنشآت وجمع اهتمام العملاء وتحليل تفاعلهم.",
  edu_t:"جامعة AOU", edu_d:"بكالوريوس – تخصص تقنية المعلومات والحوسبة (مستمر في الدراسة).",
  courses_t:"الدورات والتدريب",
  c1:"عدة معسكرات تدريبية في الذكاء الاصطناعي.", c2:"التعرف على تطبيقات الذكاء الاصطناعي في المجالات التجارية.", c3:"شهادات تدريبية في لغات البرمجة وتطوير الألعاب والذكاء الاصطناعي.",
@@ -414,10 +340,10 @@ ar:{
  footer:"جميع الحقوق محفوظة"
 },
 en:{
- brand:"Salem Kwair", nav_about:"About", nav_skills:"Skills", nav_exp:"Experience", nav_projects:"Work", nav_edu:"Education & Achievements", nav_contact:"Contact",
+ brand:"Salem Kwair", nav_about:"About", nav_skills:"Skills", nav_exp:"Experience", nav_edu:"Education & Achievements", nav_contact:"Contact",
  badge:"Open to work & projects", hi:"Hi, I'm", name:"Salem Mohammed Kwair",
  hero_lead:"IT specialist and web developer based in Riyadh. I turn client requirements into practical digital solutions: landing pages, registration systems, and admin dashboards.",
- cta_contact:"Contact me", cta_work:"View my work", cta_pdf:"Save as PDF",
+ cta_pdf:"Download CV (PDF)",
  roles:["Web Developer","IT Specialist","UI Developer","AI Enthusiast"],
  about_p1:"I'm passionate about information technology and software development, with hands-on experience delivering technical projects, building web pages and electronic systems, and turning client requirements into digital solutions.",
  about_p2:"I work with HTML, CSS, JavaScript, PHP and SQL, and I'm interested in AI and computer vision applications. I aim to keep growing my skills and contribute to technical projects that help organizations reach their goals.",
@@ -438,10 +364,6 @@ en:{
  e2_a:"Developed web solutions for businesses.",
  e2_b:"Worked on projects to showcase products, gather customer interest and analyze engagement.",
  e2_c:"Designed admin interfaces to manage data, track orders and view reports.",
- p1_t:"Landing Pages", p1_d:"Professional landing pages for businesses and services, designed to attract visitors and convert them into customers.",
- p2_t:"User Registration Pages", p2_d:"Registration forms and pages that collect user data and connect to a database.",
- p3_t:"Admin Dashboards", p3_d:"Admin interfaces for managing data, tracking orders and viewing reports.",
- p4_t:"Product Showcase & Engagement", p4_d:"Solutions to present a business's products, gather customer interest and analyze engagement.",
  edu_t:"AOU University", edu_d:"Bachelor's – Information Technology & Computing (ongoing).",
  courses_t:"Courses & Training",
  c1:"Several AI training bootcamps.", c2:"Exploring AI applications in business fields.", c3:"Training certificates in programming languages, game development and AI.",
@@ -484,21 +406,10 @@ function setLang(l){
   startTyping();
 }
 
-function setTheme(t){
-  document.documentElement.dataset.theme = t;
-  $('#themeBtn').textContent = t === 'dark' ? '🌙' : '☀️';
-  $('meta[name=theme-color]').content = t === 'dark' ? '#0b0f1a' : '#f5f7fc';
-  try { localStorage.setItem('theme', t); } catch(e){}
-}
-
 $('#langBtn').onclick = () => setLang(lang === 'ar' ? 'en' : 'ar');
-$('#themeBtn').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
 $('#menuBtn').onclick = () => $('#nav').classList.toggle('open');
 $$('nav a').forEach(a => a.addEventListener('click', () => $('#nav').classList.remove('open')));
 
-let savedTheme = 'dark';
-try { savedTheme = localStorage.getItem('theme') || 'dark'; } catch(e){}
-setTheme(savedTheme);
 setLang(lang);
 $('#year').textContent = new Date().getFullYear();
 
